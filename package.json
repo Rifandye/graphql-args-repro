@@ -1,0 +1,28 @@
+{
+  "name": "graphql-args-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --ignoreConfig --noEmit --strict generated/graphql.ts",
+    "sorted": "npm run build && node dist/main.js && npm run check",
+    "unsorted": "npm run build && node dist/main.js --no-sort && npm run check"
+  },
+  "dependencies": {
+    "@apollo/server": "5.5.5",
+    "@as-integrations/express5": "1.1.2",
+    "@nestjs/apollo": "14.3.0",
+    "@nestjs/common": "12.7.6",
+    "@nestjs/core": "12.7.6",
+    "@nestjs/graphql": "14.3.0",
+    "@nestjs/platform-express": "12.7.6",
+    "graphql": "16.15.0",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2",
+    "ts-morph": "28.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "6.0.3"
+  }
+}
